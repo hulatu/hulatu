@@ -17,8 +17,7 @@
 <br>
 
 ![关注](https://img.shields.io/github/followers/hulatu?style=flat-square&label=%E5%85%B3%E6%B3%A8&color=1b1917)
-![仓库](https://img.shields.io/static/v1?label=%E4%BB%93%E5%BA%93&message=8&color=1b1917&style=flat-square)
-![更新于](https://img.shields.io/static/v1?label=%E6%9B%B4%E6%96%B0%E4%BA%8E&message=2026-11&color=1b1917&style=flat-square)
+![博客更新](https://img.shields.io/github/last-commit/hulatu/hulatu_blog?style=flat-square&label=%E5%8D%9A%E5%AE%A2%E6%9B%B4%E6%96%B0&color=1b1917)
 
 </div>
 
@@ -35,8 +34,8 @@
 
 | 项目 | 是什么 |
 | --- | --- |
-| **[hulatu.com](https://hulatu.com/)**<br>![Hugo](https://img.shields.io/static/v1?label=&message=Hugo&color=ff4088&style=flat-square&logo=hugo&logoColor=white) ![Cloudflare](https://img.shields.io/static/v1?label=&message=Cloudflare%20Pages&color=f38020&style=flat-square&logo=cloudflare&logoColor=white) | 个人博客。137 篇文章、28 期周刊，RSS 全文输出，没有任何追踪脚本。 |
-| **[Publishing_Platform](https://github.com/hulatu/Publishing_Platform)**<br>![TS](https://img.shields.io/static/v1?label=&message=TypeScript&color=3178c6&style=flat-square&logo=typescript&logoColor=white) ![React](https://img.shields.io/static/v1?label=&message=React&color=61dafb&style=flat-square&logo=react&logoColor=white) | 一篇 Markdown，一次分发到 11 个平台：公众号排版、少数派、知乎、豆瓣、B 站、头条…… 纯静态，粘贴即用。 |
+| **[hulatu.com](https://hulatu.com/)**<br>![Hugo](https://img.shields.io/static/v1?label=&message=Hugo&color=ff4088&style=flat-square&logo=hugo&logoColor=white) ![Cloudflare](https://img.shields.io/static/v1?label=&message=Cloudflare%20Pages&color=f38020&style=flat-square&logo=cloudflare&logoColor=white) | 个人博客。文章与周刊在站点归档里持续更新，RSS 全文输出，没有任何追踪脚本。 |
+| **[Publishing_Platform](https://github.com/hulatu/Publishing_Platform)**<br>![TS](https://img.shields.io/static/v1?label=&message=TypeScript&color=3178c6&style=flat-square&logo=typescript&logoColor=white) ![React](https://img.shields.io/static/v1?label=&message=React&color=61dafb&style=flat-square&logo=react&logoColor=white) | 一篇 Markdown，分发到公众号、少数派、知乎、豆瓣、头条号、推特长文，以及小红书、推特、即刻、微博；另有配图卡片。纯前端，粘贴即用。 |
 | **[sspai-tidy](https://github.com/hulatu/sspai-tidy)**<br>![JS](https://img.shields.io/static/v1?label=&message=JavaScript&color=f7df1e&style=flat-square&logo=javascript&logoColor=black) | 少数派阅读页整理脚本 —— 去掉噪音，只留正文。 |
 | **[Video-Fullscreen](https://github.com/hulatu/Video-Fullscreen)**<br>![JS](https://img.shields.io/static/v1?label=&message=JavaScript&color=f7df1e&style=flat-square&logo=javascript&logoColor=black) | 给网页视频加一个「网页全屏」，双击就满屏，不用切系统全屏。 |
 
@@ -44,7 +43,7 @@
 
 | 入口 | 看什么 |
 | --- | --- |
-| 📚 **[文章总览](https://hulatu.com/archive/)** | 按年份分组，全站唯一的搜索框在这里 |
+| 📚 **[文章总览](https://hulatu.com/archive/)** | 按年份分组；全站搜索用 `⌘K` |
 | 📰 **[周刊](https://hulatu.com/weekly/)** | 每周一期，收集这周值得读的东西 |
 | ⭐ **[精选](https://hulatu.com/featured/)** | 自己挑的几篇，不知道从哪看起就从这看 |
 | 📡 **[订阅](https://hulatu.com/index.xml)** | RSS 全文输出，订阅地址常年不变 |
@@ -67,7 +66,7 @@
 博客的源码在 **[hulatu/hulatu_blog](https://github.com/hulatu/hulatu_blog)** —— Hugo 站点、`layouts/` 下的站点层覆盖、
 发布脚本和跑步数据都在那边。
 
-- 🛠 想跑起来 / 想改哪一块 → **[站点手册](https://github.com/hulatu/hulatu_blog/blob/main/README.md)**（本地预览、仓库地图、「想改什么 去哪改」28 行索引）
+- 🛠 想跑起来 / 想改哪一块 → **[站点手册](https://github.com/hulatu/hulatu_blog/blob/main/README.md)**（本地预览、仓库地图、「想改什么 去哪改」逐条索引）
 - 🔧 维护手册与踩过的坑 → [MAINTENANCE.md](https://github.com/hulatu/hulatu_blog/blob/main/MAINTENANCE.md)
 - 🎨 视觉规范 → [DESIGN.md](https://github.com/hulatu/hulatu_blog/blob/main/DESIGN.md)
 
