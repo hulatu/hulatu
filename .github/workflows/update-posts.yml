@@ -1,0 +1,37 @@
+name: 更新「最近在写」
+
+on:
+  schedule:
+    # 每天 00:07 UTC = 08:07 Asia/Shanghai，避开整点排队
+    - cron: "7 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-posts
+  cancel-in-progress: true
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: 检出仓库
+        uses: actions/checkout@v4
+
+      - name: 抓取 RSS 并写入 README
+        run: python3 .github/scripts/update_posts.py
+
+      - name: 有变化才提交
+        run: |
+          if git diff --quiet -- README.md; then
+            echo "README 没有变化，跳过提交"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git commit -m "chore: 自动更新「最近在写」"
+          git push
