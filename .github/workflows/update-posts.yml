@@ -19,7 +19,7 @@ jobs:
     timeout-minutes: 5
     steps:
       - name: 检出仓库
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       - name: 抓取 RSS 并写入 README
         run: python3 .github/scripts/update_posts.py

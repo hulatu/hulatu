@@ -1,0 +1,3 @@
+# Hugo 构建产物（这个仓库只放主页 README）
+/.hugo_build.lock
+/public/
