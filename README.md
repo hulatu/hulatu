@@ -14,9 +14,9 @@
 
 <!-- LATEST_POSTS:START -->
 
+- [#34 发条周刊 | 我们为什么越来越离不开视频](https://hulatu.com/posts/2026/12/13/newsletter-34/) · 2026-12-13
 - [#33 发条周刊 | 普通人逃离 AI 束缚指南](https://hulatu.com/posts/2026/12/06/newsletter-33/) · 2026-12-06
 - [不想再折腾 AI 了](https://hulatu.com/posts/2026/12/02/not-interested-in-messing-with-ai-anymore/) · 2026-12-02
-- [#32 发条周刊 | 调整一下博客样式，修改一下周刊格式](https://hulatu.com/posts/2026/11/29/newsletter-32/) · 2026-11-29
 
 <!-- LATEST_POSTS:END -->
 
